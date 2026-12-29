@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268" role="img" aria-label="Technical Stack Overview">
+  <rect x="1" y="1" width="898" height="266" rx="16" fill="#0b1020" stroke="#242e52" stroke-width="1.2"/>
+  <circle cx="34" cy="34" r="5" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="1.2">TECHNICAL ARSENAL &amp; CORE FOCUS</text>
+  <text x="872" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8">ML · LLM · BACKEND · DATA</text>
+  
+    <g transform="translate(28, 66)">
+      <rect width="270" height="84" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+      <text x="15" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Core ML &amp; NLP</text>
+      <text x="255" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#8b5cf6">88%</text>
+      <rect x="15" y="34" width="240" height="6" rx="3" fill="#1e293b"/>
+      <rect x="15" y="34" width="0" height="6" rx="3" fill="#8b5cf6">
+        <animate attributeName="width" from="0" to="211" dur="1.1s" begin="0.00s" fill="freeze"/>
+      </rect>
+      <rect x="15" y="53" width="55" height="20" rx="6" fill="#17203d"/><text x="42.5" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">Python</text><rect x="76.0" y="53" width="94" height="20" rx="6" fill="#17203d"/><text x="123.0" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">Scikit-learn</text><rect x="176.0" y="53" width="55" height="20" rx="6" fill="#17203d"/><text x="203.5" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">TF-IDF</text>
+    </g>
+    <g transform="translate(315, 66)">
+      <rect width="270" height="84" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+      <text x="15" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">LLM &amp; GenAI</text>
+      <text x="255" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#22d3ee">82%</text>
+      <rect x="15" y="34" width="240" height="6" rx="3" fill="#1e293b"/>
+      <rect x="15" y="34" width="0" height="6" rx="3" fill="#22d3ee">
+        <animate attributeName="width" from="0" to="196" dur="1.1s" begin="0.12s" fill="freeze"/>
+      </rect>
+      <rect x="15" y="53" width="81" height="20" rx="6" fill="#17203d"/><text x="55.5" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">Claude API</text><rect x="102.0" y="53" width="36" height="20" rx="6" fill="#17203d"/><text x="119.8" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">RAG</text><rect x="143.5" y="53" width="74" height="20" rx="6" fill="#17203d"/><text x="180.8" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">LangChain</text>
+    </g>
+    <g transform="translate(602, 66)">
+      <rect width="270" height="84" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+      <text x="15" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Backend &amp; APIs</text>
+      <text x="255" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#c084fc">86%</text>
+      <rect x="15" y="34" width="240" height="6" rx="3" fill="#1e293b"/>
+      <rect x="15" y="34" width="0" height="6" rx="3" fill="#c084fc">
+        <animate attributeName="width" from="0" to="206" dur="1.1s" begin="0.24s" fill="freeze"/>
+      </rect>
+      <rect x="15" y="53" width="62" height="20" rx="6" fill="#17203d"/><text x="45.8" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">FastAPI</text><rect x="82.5" y="53" width="48" height="20" rx="6" fill="#17203d"/><text x="106.8" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">Flask</text><rect x="137.0" y="53" width="74" height="20" rx="6" fill="#17203d"/><text x="174.2" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">REST APIs</text>
+    </g>
+    <g transform="translate(28, 164)">
+      <rect width="270" height="84" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+      <text x="15" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Data &amp; BI</text>
+      <text x="255" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#22d3ee">84%</text>
+      <rect x="15" y="34" width="240" height="6" rx="3" fill="#1e293b"/>
+      <rect x="15" y="34" width="0" height="6" rx="3" fill="#22d3ee">
+        <animate attributeName="width" from="0" to="201" dur="1.1s" begin="0.36s" fill="freeze"/>
+      </rect>
+      <rect x="15" y="53" width="55" height="20" rx="6" fill="#17203d"/><text x="42.5" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">Pandas</text><rect x="76.0" y="53" width="48" height="20" rx="6" fill="#17203d"/><text x="100.2" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">NumPy</text><rect x="130.5" y="53" width="81" height="20" rx="6" fill="#17203d"/><text x="171.0" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">Matplotlib</text>
+    </g>
+    <g transform="translate(315, 164)">
+      <rect width="270" height="84" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+      <text x="15" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Databases</text>
+      <text x="255" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#8b5cf6">80%</text>
+      <rect x="15" y="34" width="240" height="6" rx="3" fill="#1e293b"/>
+      <rect x="15" y="34" width="0" height="6" rx="3" fill="#8b5cf6">
+        <animate attributeName="width" from="0" to="192" dur="1.1s" begin="0.48s" fill="freeze"/>
+      </rect>
+      <rect x="15" y="53" width="48" height="20" rx="6" fill="#17203d"/><text x="39.2" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">MySQL</text><rect x="69.5" y="53" width="81" height="20" rx="6" fill="#17203d"/><text x="110.0" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">SQL Server</text><rect x="156.5" y="53" width="62" height="20" rx="6" fill="#17203d"/><text x="187.2" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">PyMySQL</text>
+    </g>
+    <g transform="translate(602, 164)">
+      <rect width="270" height="84" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+      <text x="15" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Web &amp; Tools</text>
+      <text x="255" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#c084fc">78%</text>
+      <rect x="15" y="34" width="240" height="6" rx="3" fill="#1e293b"/>
+      <rect x="15" y="34" width="0" height="6" rx="3" fill="#c084fc">
+        <animate attributeName="width" from="0" to="187" dur="1.1s" begin="0.60s" fill="freeze"/>
+      </rect>
+      <rect x="15" y="53" width="42" height="20" rx="6" fill="#17203d"/><text x="36.0" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">HTML</text><rect x="63.0" y="53" width="36" height="20" rx="6" fill="#17203d"/><text x="80.8" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">CSS</text><rect x="104.5" y="53" width="74" height="20" rx="6" fill="#17203d"/><text x="141.8" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">WordPress</text><rect x="185.0" y="53" width="55" height="20" rx="6" fill="#17203d"/><text x="212.5" y="66.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#e2e8f0">Twilio</text>
+    </g>
+</svg>

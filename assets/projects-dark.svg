@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 294" width="900" height="294" role="img" aria-label="Featured Projects">
+  <rect x="1" y="1" width="898" height="292" rx="16" fill="#0b1020" stroke="#242e52" stroke-width="1.2"/>
+  <circle cx="34" cy="34" r="5" fill="#8b5cf6">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#f8fafc" letter-spacing="1.2">FEATURED SYSTEMS &amp; BUILDS</text>
+  <text x="872" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8">INTERNSHIP · AI/ML · ANALYTICS</text>
+  
+  <g transform="translate(28, 66)">
+    <rect width="414" height="98" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+    <rect x="0" y="14" width="4" height="70" rx="2" fill="#8b5cf6"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#8b5cf6">01</text>
+    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc">AI Resume Screener</text>
+    <circle cx="394" cy="24" r="3.6" fill="#8b5cf6">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#cbd5e1">NLP candidate matching with TF-IDF, Scikit-learn &amp; Flask APIs.</text>
+    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#94a3b8">Python · Flask · SQL Server</text>
+  </g>
+  <g transform="translate(458, 66)">
+    <rect width="414" height="98" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+    <rect x="0" y="14" width="4" height="70" rx="2" fill="#22d3ee"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#22d3ee">02</text>
+    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc">AI Fee Collection System</text>
+    <circle cx="394" cy="24" r="3.6" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#cbd5e1">BA Info Tech internship · FastAPI, MySQL &amp; Twilio reminders.</text>
+    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#94a3b8">FastAPI · SQLAlchemy · Twilio</text>
+  </g>
+  <g transform="translate(28, 178)">
+    <rect width="414" height="98" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+    <rect x="0" y="14" width="4" height="70" rx="2" fill="#34d399"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#34d399">03</text>
+    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc">Claude API AI Chatbot</text>
+    <circle cx="394" cy="24" r="3.6" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#cbd5e1">Conversational LLM assistant with clean prompt-response flow.</text>
+    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#94a3b8">Python · Claude API · LLM</text>
+  </g>
+  <g transform="translate(458, 178)">
+    <rect width="414" height="98" rx="12" fill="#111830" stroke="#242e52" stroke-width="1"/>
+    <rect x="0" y="14" width="4" height="70" rx="2" fill="#f59e0b"/>
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#f59e0b">04</text>
+    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc">Blinkit Sales Dashboard</text>
+    <circle cx="394" cy="24" r="3.6" fill="#f59e0b">
+      <animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#cbd5e1">Interactive Power BI analytics powered by DAX &amp; Power Query.</text>
+    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#94a3b8">Power BI · DAX · Power Query</text>
+  </g>
+</svg>
