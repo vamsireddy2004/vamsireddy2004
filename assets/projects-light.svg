@@ -1,53 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 294" width="900" height="294" role="img" aria-label="Featured Projects">
-  <rect x="1" y="1" width="898" height="292" rx="16" fill="#ffffff" stroke="#dbeafe" stroke-width="1.2"/>
-  <circle cx="34" cy="34" r="5" fill="#5b21b6">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318" role="img" aria-label="3D Featured Systems and Builds">
+  <defs>
+    <linearGradient id="pbg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <clipPath id="pclip-light-0"><rect width="414" height="108" rx="14"/></clipPath>
+    <clipPath id="pclip-light-1"><rect width="414" height="108" rx="14"/></clipPath>
+    <clipPath id="pclip-light-2"><rect width="414" height="108" rx="14"/></clipPath>
+    <clipPath id="pclip-light-3"><rect width="414" height="108" rx="14"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="316" rx="18" fill="url(#pbg-light)" stroke="#dbeafe" stroke-width="1.2"/>
+  <circle cx="34" cy="34" r="5" fill="#8b5cf6">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
-  <text x="48" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" fill="#0f172a" letter-spacing="1.2">FEATURED SYSTEMS &amp; BUILDS</text>
+  <text x="48" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="800" fill="#0f172a" letter-spacing="1.2">FEATURED SYSTEMS &amp; HOLOGRAPHIC BUILDS</text>
   <text x="872" y="39" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b">INTERNSHIP · AI/ML · ANALYTICS</text>
   
   <g transform="translate(28, 66)">
-    <rect width="414" height="98" rx="12" fill="#f8fafc" stroke="#dbeafe" stroke-width="1"/>
-    <rect x="0" y="14" width="4" height="70" rx="2" fill="#5b21b6"/>
-    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#5b21b6">01</text>
-    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">AI Resume Screener</text>
-    <circle cx="394" cy="24" r="3.6" fill="#5b21b6">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
-    </circle>
-    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475569">NLP candidate matching with TF-IDF, Scikit-learn &amp; Flask APIs.</text>
-    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#64748b">Python · Flask · SQL Server</text>
+    <!-- 3D card extrusion shadow -->
+    <rect x="0" y="6" width="414" height="108" rx="14" fill="#c7d2fe"/>
+    <g clip-path="url(#pclip-light-0)">
+      <rect width="414" height="108" rx="14" fill="#ffffff" stroke="#dbeafe" stroke-width="1"/>
+      <!-- Glowing left accent spine -->
+      <rect x="0" y="14" width="4.5" height="80" rx="2.2" fill="#8b5cf6"/>
+      <!-- Recessed 3D Hologram Icon Screen -->
+      <rect x="16" y="16" width="46" height="46" rx="10" fill="#f1f5f9" stroke="#8b5cf6" stroke-width="1" stroke-opacity="0.45"/>
+      <g transform="translate(19, 19)">
+        <rect x="6" y="4" width="28" height="32" rx="4" fill="none" stroke="#8b5cf6" stroke-width="1.4" opacity="0.8"/><line x1="11" y1="12" x2="29" y2="12" stroke="#8b5cf6" stroke-width="1.5" opacity="0.7"/><line x1="11" y1="19" x2="26" y2="19" stroke="#8b5cf6" stroke-width="1.5" opacity="0.5"/><line x1="11" y1="26" x2="24" y2="26" stroke="#8b5cf6" stroke-width="1.5" opacity="0.5"/><line x1="4" y1="8" x2="36" y2="8" stroke="#ffffff" stroke-width="1.8" opacity="0.9"><animate attributeName="y1" values="6;34;6" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y2" values="6;34;6" dur="2.4s" repeatCount="indefinite"/></line>
+      </g>
+      <!-- Content -->
+      <text x="74" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#8b5cf6">01</text>
+      <text x="97" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#0f172a">AI Resume Screener</text>
+      <text x="74" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.8" fill="#475569">NLP candidate matching via TF-IDF, Scikit-learn &amp; Flask APIs.</text>
+      <line x1="16" y1="74" x2="398" y2="74" stroke="#dbeafe" stroke-width="0.8" opacity="0.6"/>
+      <text x="16" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="700" fill="#64748b">Python · Flask · SQL Server</text>
+      <circle cx="392" cy="90" r="3.6" fill="#8b5cf6">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.00s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Diagonal glass reflection sweep -->
+      <polygon points="-80,0 -30,0 -90,108 -140,108" fill="#ffffff" opacity="0.32">
+        <animateTransform attributeName="transform" type="translate" values="-80,0;580,0;580,0" dur="6.5s" begin="0.0s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <rect width="414" height="108" rx="14" fill="none" stroke="#dbeafe" stroke-width="1"/>
   </g>
   <g transform="translate(458, 66)">
-    <rect width="414" height="98" rx="12" fill="#f8fafc" stroke="#dbeafe" stroke-width="1"/>
-    <rect x="0" y="14" width="4" height="70" rx="2" fill="#0284c7"/>
-    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#0284c7">02</text>
-    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">AI Fee Collection System</text>
-    <circle cx="394" cy="24" r="3.6" fill="#0284c7">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475569">BA Info Tech internship · FastAPI, MySQL &amp; Twilio reminders.</text>
-    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#64748b">FastAPI · SQLAlchemy · Twilio</text>
+    <!-- 3D card extrusion shadow -->
+    <rect x="0" y="6" width="414" height="108" rx="14" fill="#c7d2fe"/>
+    <g clip-path="url(#pclip-light-1)">
+      <rect width="414" height="108" rx="14" fill="#ffffff" stroke="#dbeafe" stroke-width="1"/>
+      <!-- Glowing left accent spine -->
+      <rect x="0" y="14" width="4.5" height="80" rx="2.2" fill="#22d3ee"/>
+      <!-- Recessed 3D Hologram Icon Screen -->
+      <rect x="16" y="16" width="46" height="46" rx="10" fill="#f1f5f9" stroke="#22d3ee" stroke-width="1" stroke-opacity="0.45"/>
+      <g transform="translate(19, 19)">
+        <circle cx="10" cy="20" r="4" fill="#22d3ee"/><circle cx="30" cy="10" r="3.5" fill="#22d3ee" opacity="0.8"/><circle cx="30" cy="30" r="3.5" fill="#22d3ee" opacity="0.8"/><line x1="13" y1="18" x2="27" y2="11" stroke="#22d3ee" stroke-width="1.3"/><line x1="13" y1="22" x2="27" y2="29" stroke="#22d3ee" stroke-width="1.3"/><circle r="2.2" fill="#ffffff"><animateMotion dur="1.8s" repeatCount="indefinite" path="M 10,20 L 30,10"/></circle><circle r="2.2" fill="#ffffff"><animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M 10,20 L 30,30"/></circle>
+      </g>
+      <!-- Content -->
+      <text x="74" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#22d3ee">02</text>
+      <text x="97" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#0f172a">AI Fee Collection System</text>
+      <text x="74" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.8" fill="#475569">BA Info Tech internship · FastAPI, MySQL &amp; Twilio reminders.</text>
+      <line x1="16" y1="74" x2="398" y2="74" stroke="#dbeafe" stroke-width="0.8" opacity="0.6"/>
+      <text x="16" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="700" fill="#64748b">FastAPI · SQLAlchemy · Twilio</text>
+      <circle cx="392" cy="90" r="3.6" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.35s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Diagonal glass reflection sweep -->
+      <polygon points="-80,0 -30,0 -90,108 -140,108" fill="#ffffff" opacity="0.32">
+        <animateTransform attributeName="transform" type="translate" values="-80,0;580,0;580,0" dur="6.5s" begin="1.1s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <rect width="414" height="108" rx="14" fill="none" stroke="#dbeafe" stroke-width="1"/>
   </g>
-  <g transform="translate(28, 178)">
-    <rect width="414" height="98" rx="12" fill="#f8fafc" stroke="#dbeafe" stroke-width="1"/>
-    <rect x="0" y="14" width="4" height="70" rx="2" fill="#059669"/>
-    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#059669">03</text>
-    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">Claude API AI Chatbot</text>
-    <circle cx="394" cy="24" r="3.6" fill="#059669">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
-    </circle>
-    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475569">Conversational LLM assistant with clean prompt-response flow.</text>
-    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#64748b">Python · Claude API · LLM</text>
+  <g transform="translate(28, 190)">
+    <!-- 3D card extrusion shadow -->
+    <rect x="0" y="6" width="414" height="108" rx="14" fill="#c7d2fe"/>
+    <g clip-path="url(#pclip-light-2)">
+      <rect width="414" height="108" rx="14" fill="#ffffff" stroke="#dbeafe" stroke-width="1"/>
+      <!-- Glowing left accent spine -->
+      <rect x="0" y="14" width="4.5" height="80" rx="2.2" fill="#34d399"/>
+      <!-- Recessed 3D Hologram Icon Screen -->
+      <rect x="16" y="16" width="46" height="46" rx="10" fill="#f1f5f9" stroke="#34d399" stroke-width="1" stroke-opacity="0.45"/>
+      <g transform="translate(19, 19)">
+        <circle cx="20" cy="20" r="6" fill="#34d399" opacity="0.9"/><ellipse cx="20" cy="20" rx="15" ry="6" fill="none" stroke="#34d399" stroke-width="1.3" transform="rotate(-25 20 20)"/><ellipse cx="20" cy="20" rx="15" ry="6" fill="none" stroke="#34d399" stroke-width="1.3" transform="rotate(25 20 20)"/><circle r="2.3" fill="#ffffff"><animateMotion dur="2.8s" repeatCount="indefinite" path="M 5,20 A 15,6 0 1,1 35,20 A 15,6 0 1,1 5,20"/></circle>
+      </g>
+      <!-- Content -->
+      <text x="74" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#34d399">03</text>
+      <text x="97" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#0f172a">Claude API AI Chatbot</text>
+      <text x="74" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.8" fill="#475569">Conversational LLM assistant with clean prompt-response flow.</text>
+      <line x1="16" y1="74" x2="398" y2="74" stroke="#dbeafe" stroke-width="0.8" opacity="0.6"/>
+      <text x="16" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="700" fill="#64748b">Python · Claude API · LLM</text>
+      <circle cx="392" cy="90" r="3.6" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="2.70s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Diagonal glass reflection sweep -->
+      <polygon points="-80,0 -30,0 -90,108 -140,108" fill="#ffffff" opacity="0.32">
+        <animateTransform attributeName="transform" type="translate" values="-80,0;580,0;580,0" dur="6.5s" begin="2.2s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <rect width="414" height="108" rx="14" fill="none" stroke="#dbeafe" stroke-width="1"/>
   </g>
-  <g transform="translate(458, 178)">
-    <rect width="414" height="98" rx="12" fill="#f8fafc" stroke="#dbeafe" stroke-width="1"/>
-    <rect x="0" y="14" width="4" height="70" rx="2" fill="#d97706"/>
-    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#d97706">04</text>
-    <text x="42" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" font-weight="700" fill="#0f172a">Blinkit Sales Dashboard</text>
-    <circle cx="394" cy="24" r="3.6" fill="#d97706">
-      <animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" fill="#475569">Interactive Power BI analytics powered by DAX &amp; Power Query.</text>
-    <text x="18" y="79" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="600" fill="#64748b">Power BI · DAX · Power Query</text>
+  <g transform="translate(458, 190)">
+    <!-- 3D card extrusion shadow -->
+    <rect x="0" y="6" width="414" height="108" rx="14" fill="#c7d2fe"/>
+    <g clip-path="url(#pclip-light-3)">
+      <rect width="414" height="108" rx="14" fill="#ffffff" stroke="#dbeafe" stroke-width="1"/>
+      <!-- Glowing left accent spine -->
+      <rect x="0" y="14" width="4.5" height="80" rx="2.2" fill="#f59e0b"/>
+      <!-- Recessed 3D Hologram Icon Screen -->
+      <rect x="16" y="16" width="46" height="46" rx="10" fill="#f1f5f9" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.45"/>
+      <g transform="translate(19, 19)">
+        <rect x="7" y="20" width="6" height="14" rx="1.5" fill="#f59e0b" opacity="0.75"><animate attributeName="height" values="10;18;10" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="24;16;24" dur="2.2s" repeatCount="indefinite"/></rect><rect x="17" y="12" width="6" height="22" rx="1.5" fill="#f59e0b"><animate attributeName="height" values="16;24;16" dur="2.2s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="y" values="18;10;18" dur="2.2s" begin="0.4s" repeatCount="indefinite"/></rect><rect x="27" y="16" width="6" height="18" rx="1.5" fill="#f59e0b" opacity="0.88"><animate attributeName="height" values="12;20;12" dur="2.2s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="y" values="22;14;22" dur="2.2s" begin="0.8s" repeatCount="indefinite"/></rect>
+      </g>
+      <!-- Content -->
+      <text x="74" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800" fill="#f59e0b">04</text>
+      <text x="97" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#0f172a">Blinkit Sales Dashboard</text>
+      <text x="74" y="53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.8" fill="#475569">Interactive Power BI analytics powered by DAX &amp; Power Query.</text>
+      <line x1="16" y1="74" x2="398" y2="74" stroke="#dbeafe" stroke-width="0.8" opacity="0.6"/>
+      <text x="16" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" font-weight="700" fill="#64748b">Power BI · DAX · Power Query</text>
+      <circle cx="392" cy="90" r="3.6" fill="#f59e0b">
+        <animate attributeName="opacity" values="1;0.25;1" dur="3.05s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Diagonal glass reflection sweep -->
+      <polygon points="-80,0 -30,0 -90,108 -140,108" fill="#ffffff" opacity="0.32">
+        <animateTransform attributeName="transform" type="translate" values="-80,0;580,0;580,0" dur="6.5s" begin="3.3s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <rect width="414" height="108" rx="14" fill="none" stroke="#dbeafe" stroke-width="1"/>
   </g>
 </svg>

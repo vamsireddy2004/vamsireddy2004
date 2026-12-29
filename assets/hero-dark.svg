@@ -1,169 +1,295 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="G V Vamsidhar Reddy - AI/ML and Backend Developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="G V Vamsidhar Reddy - 3D AI/ML and Backend Developer Banner">
   <defs>
-    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060913"/>
-      <stop offset="55%" stop-color="#0f152b"/>
-      <stop offset="100%" stop-color="#171130"/>
+    <!-- Deep cinematic background -->
+    <linearGradient id="hbg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#03050c"/>
+      <stop offset="52%" stop-color="#090f24"/>
+      <stop offset="100%" stop-color="#160d2c"/>
     </linearGradient>
 
-    <linearGradient id="titleGrad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="48%" stop-color="#c084fc"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
-      <animate attributeName="x1" values="0%;20%;0%" dur="6s" repeatCount="indefinite"/>
-    </linearGradient>
-
-    <linearGradient id="ringGrad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8b5cf6"/>
-      <stop offset="50%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#c084fc"/>
-    </linearGradient>
-
-    <radialGradient id="glow-dark" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.45"/>
-      <stop offset="45%" stop-color="#22d3ee" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    <!-- Volumetric nebula lights -->
+    <radialGradient id="nebulaA-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.42"/>
+      <stop offset="40%" stop-color="#7c3aed" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#03050c" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="sweep-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    <radialGradient id="nebulaB-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#03050c" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Metallic 3D title gradient -->
+    <linearGradient id="title3d-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="42%" stop-color="#22d3ee"/>
+      <stop offset="72%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+      <animate attributeName="x1" values="-40%;20%;-40%" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="100%;140%;100%" dur="7s" repeatCount="indefinite"/>
     </linearGradient>
 
-    <pattern id="grid-dark" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(129, 140, 248, 0.10)" stroke-width="1"/>
-    </pattern>
+    <!-- Realistic 3D sphere shading (event horizon / glossy AI core) -->
+    <radialGradient id="coreSphere-dark" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#2e3b6e"/>
+      <stop offset="28%" stop-color="#0c1021"/>
+      <stop offset="68%" stop-color="#020308"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
 
-    <clipPath id="card-dark">
-      <rect x="1" y="1" width="898" height="278" rx="18"/>
+    <!-- Fresnel atmospheric rim highlight -->
+    <radialGradient id="fresnel-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="76%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="93%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95"/>
+    </radialGradient>
+
+    <!-- Accretion plasma gradient -->
+    <linearGradient id="plasma-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.15"/>
+      <stop offset="22%" stop-color="#7c3aed" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <!-- Floor horizon haze fade -->
+    <linearGradient id="floorFade-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#03050c" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#03050c" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#03050c" stop-opacity="0.15"/>
+    </linearGradient>
+
+    <!-- Glass card specular top sheen -->
+    <linearGradient id="sheen-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255, 255, 255, 0.24)" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="rgba(255, 255, 255, 0.24)" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Drop shadow filter for 3D depth -->
+    <filter id="glowSoft-dark" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="glowTight-dark" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="shadow3d-dark" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+
+    <!-- Split clip paths so accretion ring truly passes BEHIND and IN FRONT of 3D sphere -->
+    <clipPath id="ringBack-dark">
+      <rect x="-180" y="-120" width="360" height="120"/>
+    </clipPath>
+    <clipPath id="ringFront-dark">
+      <rect x="-180" y="0" width="360" height="120"/>
+    </clipPath>
+
+    <clipPath id="cardClip-dark">
+      <rect x="1" y="1" width="898" height="298" rx="20"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#card-dark)">
-    <!-- Background -->
-    <rect width="900" height="280" fill="url(#bg-dark)"/>
-    <rect width="900" height="280" fill="url(#grid-dark)"/>
+  <g clip-path="url(#cardClip-dark)">
+    <!-- Base backdrop -->
+    <rect width="900" height="300" fill="url(#hbg-dark)"/>
 
-    <!-- Ambient Glows -->
-    <circle cx="725" cy="140" r="175" fill="url(#glow-dark)"/>
-    <circle cx="110" cy="40" r="140" fill="url(#glow-dark)" opacity="0.45"/>
+    <!-- Deep nebula volumetric blooms -->
+    <ellipse cx="708" cy="134" rx="250" ry="185" fill="url(#nebulaA-dark)"/>
+    <ellipse cx="140" cy="48" rx="210" ry="130" fill="url(#nebulaB-dark)"/>
 
-    <!-- Subtle starfield -->
-  <circle cx="42" cy="34" r="1.5" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="2.8s" repeatCount="indefinite"/></circle>
-  <circle cx="118" cy="68" r="1.2" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.6s" repeatCount="indefinite"/></circle>
-  <circle cx="205" cy="28" r="1.4" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="4.1s" repeatCount="indefinite"/></circle>
-  <circle cx="312" cy="46" r="1.0" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.1s" repeatCount="indefinite"/></circle>
-  <circle cx="420" cy="26" r="1.6" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="4.5s" repeatCount="indefinite"/></circle>
-  <circle cx="510" cy="58" r="1.1" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="2.9s" repeatCount="indefinite"/></circle>
-  <circle cx="78" cy="224" r="1.4" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.8s" repeatCount="indefinite"/></circle>
-  <circle cx="168" cy="246" r="1.1" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="4.2s" repeatCount="indefinite"/></circle>
-  <circle cx="284" cy="236" r="1.5" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.2s" repeatCount="indefinite"/></circle>
-  <circle cx="398" cy="250" r="1.2" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.9s" repeatCount="indefinite"/></circle>
-  <circle cx="496" cy="226" r="1.4" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.3s" repeatCount="indefinite"/></circle>
-  <circle cx="842" cy="44" r="1.4" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.4s" repeatCount="indefinite"/></circle>
-  <circle cx="868" cy="212" r="1.2" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="4.0s" repeatCount="indefinite"/></circle>
-  <circle cx="576" cy="36" r="1.3" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="3.5s" repeatCount="indefinite"/></circle>
-  <circle cx="598" cy="244" r="1.1" fill="#e2e8f0" opacity="0.7"><animate attributeName="opacity" values="0.7;0.12;0.7" dur="2.7s" repeatCount="indefinite"/></circle>
+    <!-- Stars -->
+    <circle cx="38" cy="28" r="1.3" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="2.7s" repeatCount="indefinite"/><animate attributeName="r" values="1.3;1.8;1.3" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="96" cy="62" r="0.9" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="3.8s" repeatCount="indefinite"/><animate attributeName="r" values="0.9;1.4;0.9" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="168" cy="22" r="1.5" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="4.3s" repeatCount="indefinite"/><animate attributeName="r" values="1.5;2.0;1.5" dur="4.3s" repeatCount="indefinite"/></circle>
+    <circle cx="242" cy="54" r="1.1" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="3.1s" repeatCount="indefinite"/><animate attributeName="r" values="1.1;1.6;1.1" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="334" cy="24" r="1.4" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="4.7s" repeatCount="indefinite"/><animate attributeName="r" values="1.4;1.9;1.4" dur="4.7s" repeatCount="indefinite"/></circle>
+    <circle cx="416" cy="48" r="1.0" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="2.9s" repeatCount="indefinite"/><animate attributeName="r" values="1.0;1.5;1.0" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="498" cy="26" r="1.6" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="3.5s" repeatCount="indefinite"/><animate attributeName="r" values="1.6;2.1;1.6" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="568" cy="72" r="1.2" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="4.1s" repeatCount="indefinite"/><animate attributeName="r" values="1.2;1.7;1.2" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="612" cy="34" r="1.4" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="2.8s" repeatCount="indefinite"/><animate attributeName="r" values="1.4;1.9;1.4" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="854" cy="38" r="1.6" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="3.9s" repeatCount="indefinite"/><animate attributeName="r" values="1.6;2.1;1.6" dur="3.9s" repeatCount="indefinite"/></circle>
+    <circle cx="878" cy="92" r="1.0" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="3.2s" repeatCount="indefinite"/><animate attributeName="r" values="1.0;1.5;1.0" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="838" cy="198" r="1.3" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="4.4s" repeatCount="indefinite"/><animate attributeName="r" values="1.3;1.8;1.3" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="542" cy="186" r="1.2" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="3.0s" repeatCount="indefinite"/><animate attributeName="r" values="1.2;1.7;1.2" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="50" cy="178" r="1.0" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="3.6s" repeatCount="indefinite"/><animate attributeName="r" values="1.0;1.5;1.0" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="132" cy="192" r="0.8" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="4.2s" repeatCount="indefinite"/><animate attributeName="r" values="0.8;1.3;0.8" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="452" cy="188" r="1.1" fill="#e0f2fe" opacity="0.75"><animate attributeName="opacity" values="0.75;0.1;0.75" dur="2.6s" repeatCount="indefinite"/><animate attributeName="r" values="1.1;1.6;1.1" dur="2.6s" repeatCount="indefinite"/></circle>
 
-    <!-- Animated horizontal horizon line -->
-    <line x1="0" y1="278" x2="900" y2="278" stroke="url(#sweep-dark)" stroke-width="2.5"/>
-    <rect x="-260" y="0" width="260" height="2.5" fill="url(#sweep-dark)">
-      <animate attributeName="x" values="-260;940" dur="5.5s" repeatCount="indefinite"/>
-    </rect>
+    <!-- 3D Perspective Floor Grid receding to horizon -->
+    <g>
+      <line x1="0" y1="204" x2="900" y2="204" stroke="#38bdf8" stroke-width="1.2" opacity="0.45"/>
+    <line x1="653.0" y1="204.0" x2="-57.0" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="660.9" y1="204.0" x2="52.3" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="668.7" y1="204.0" x2="161.6" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="676.6" y1="204.0" x2="270.9" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="684.4" y1="204.0" x2="380.1" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="692.3" y1="204.0" x2="489.4" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="700.1" y1="204.0" x2="598.7" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="708.0" y1="204.0" x2="708.0" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="715.9" y1="204.0" x2="817.3" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="723.7" y1="204.0" x2="926.6" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="731.6" y1="204.0" x2="1035.9" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="739.4" y1="204.0" x2="1145.1" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="747.3" y1="204.0" x2="1254.4" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="755.1" y1="204.0" x2="1363.7" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="763.0" y1="204.0" x2="1473.0" y2="302.0" stroke="#6366f1" stroke-width="0.9" opacity="0.24"/>
+    <line x1="0" y1="205.6" x2="900.0" y2="205.6" stroke="#6366f1" stroke-width="0.71" opacity="0.07"/>
+    <line x1="0" y1="211.1" x2="900.0" y2="211.1" stroke="#6366f1" stroke-width="0.74" opacity="0.09"/>
+    <line x1="0" y1="220.5" x2="900.0" y2="220.5" stroke="#6366f1" stroke-width="0.80" opacity="0.11"/>
+    <line x1="0" y1="234.3" x2="900.0" y2="234.3" stroke="#6366f1" stroke-width="0.89" opacity="0.14"/>
+    <line x1="0" y1="252.3" x2="900.0" y2="252.3" stroke="#6366f1" stroke-width="1.00" opacity="0.19"/>
+    <line x1="0" y1="274.9" x2="900.0" y2="274.9" stroke="#6366f1" stroke-width="1.13" opacity="0.24"/>
+    <line x1="0" y1="302.0" x2="900.0" y2="302.0" stroke="#6366f1" stroke-width="1.30" opacity="0.31"/>
+    <line x1="0" y1="204.0" x2="900.0" y2="204.0" stroke="#6366f1" stroke-width="1.6" opacity="0.0">
+      <animate attributeName="y1" values="204.0;302.0" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="204.0;302.0" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0" dur="4.2s" repeatCount="indefinite"/>
+    </line>
+      <!-- Soft reflection directly beneath the 3D singularity on the floor -->
+      <ellipse cx="708" cy="242" rx="125" ry="22" fill="url(#nebulaA-dark)" opacity="0.65">
+        <animate attributeName="rx" values="112;134;112" dur="4s" repeatCount="indefinite"/>
+      </ellipse>
+      <rect x="0" y="203" width="900" height="98" fill="url(#floorFade-dark)" opacity="0.35"/>
+    </g>
 
-    <!-- Singularity / Orbital AI Core (Right Side) -->
-    <g transform="translate(725, 140)">
-      <!-- Outer dashed telemetry ring -->
-      <circle r="102" fill="none" stroke="#8b5cf6" stroke-width="1.2" stroke-dasharray="5 9" opacity="0.55">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite"/>
-      </circle>
+    <!-- REALISTIC 3D SINGULARITY & DEPTH-SORTED ORBITAL RINGS -->
+    <g transform="translate(708, 134)">
+      <!-- Floating gentle bobbing motion -->
+      <animateTransform attributeName="transform" type="translate" values="708,134;708,128;708,134" dur="5.2s" repeatCount="indefinite"/>
 
-      <!-- Elliptical accretion disk 1 -->
-      <g transform="rotate(-18)">
-        <ellipse rx="116" ry="30" fill="none" stroke="url(#ringGrad-dark)" stroke-width="3.2" opacity="0.9">
-          <animate attributeName="opacity" values="0.72;1;0.72" dur="3.6s" repeatCount="indefinite"/>
-        </ellipse>
-        <ellipse rx="116" ry="30" fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-dasharray="28 190" opacity="0.95">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
-        </ellipse>
-      </g>
+      <!-- Gravitational Lensing Halo (vertical warp behind sphere) -->
+      <ellipse rx="72" ry="68" fill="none" stroke="url(#plasma-dark)" stroke-width="9" opacity="0.48" filter="url(#glowSoft-dark)">
+        <animate attributeName="opacity" values="0.35;0.62;0.35" dur="3.8s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse rx="60" ry="58" fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.65"/>
 
-      <!-- Elliptical accretion disk 2 -->
+      <!-- Outer Gyroscope Wire Ring (3D tilted) -->
       <g transform="rotate(24)">
-        <ellipse rx="96" ry="26" fill="none" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="10 12" opacity="0.6"/>
+        <ellipse rx="138" ry="34" fill="none" stroke="#8b5cf6" stroke-width="1.1" stroke-dasharray="4 10" opacity="0.52">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+        </ellipse>
       </g>
 
-      <!-- Pulsing inner aura -->
-      <circle r="54" fill="url(#glow-dark)">
-        <animate attributeName="r" values="50;62;50" dur="4s" repeatCount="indefinite"/>
-      </circle>
-
-      <!-- Core sphere -->
-      <circle r="41" fill="#050711" stroke="url(#ringGrad-dark)" stroke-width="2.6"/>
-
-      <!-- Minimal AI neural/code mark inside core -->
-      <path d="M -14 -8 L -22 0 L -14 8 M 14 -8 L 22 0 L 14 8 M -5 12 L 5 -12" fill="none" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-
-      <!-- Orbiting particle 1 -->
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.5s" repeatCount="indefinite"/>
-        <circle cx="76" cy="0" r="4.5" fill="#22d3ee"/>
+      <!-- BACK HALF of Accretion Disk (behind the 3D sphere) -->
+      <g transform="rotate(-14)" clip-path="url(#ringBack-dark)">
+        <ellipse rx="146" ry="38" fill="none" stroke="#7c3aed" stroke-width="16" opacity="0.38" filter="url(#glowSoft-dark)"/>
+        <ellipse rx="128" ry="31" fill="none" stroke="url(#plasma-dark)" stroke-width="8" opacity="0.92"/>
+        <ellipse rx="112" ry="25" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="36 62" opacity="0.95">
+          <animate attributeName="stroke-dashoffset" from="0" to="-390" dur="4.2s" repeatCount="indefinite"/>
+        </ellipse>
       </g>
 
-      <!-- Orbiting particle 2 -->
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/>
-        <circle cx="102" cy="0" r="3.6" fill="#c084fc"/>
+      <!-- 3D SPHERE (Event Horizon / Glossy Obsidian Glass Core) -->
+      <circle r="52" fill="url(#coreSphere-dark)"/>
+      <circle r="52" fill="url(#fresnel-dark)"/>
+
+      <!-- 3D Specular top-left glass reflection -->
+      <ellipse cx="-18" cy="-22" rx="18" ry="9" transform="rotate(-32 -18 -22)" fill="#ffffff" opacity="0.18"/>
+
+      <!-- 3D Rotating Latitude/Longitude AI Wireframe inside Core -->
+      <g opacity="0.55">
+        <ellipse rx="50" ry="18" fill="none" stroke="#22d3ee" stroke-width="0.9"/>
+        <ellipse rx="16" ry="50" fill="none" stroke="#22d3ee" stroke-width="0.9">
+          <animate attributeName="rx" values="16;46;16;3;16" dur="8s" repeatCount="indefinite"/>
+        </ellipse>
+        <ellipse rx="38" ry="50" fill="none" stroke="#f472b6" stroke-width="0.9" opacity="0.7">
+          <animate attributeName="rx" values="38;8;38;48;38" dur="8s" repeatCount="indefinite"/>
+        </ellipse>
       </g>
 
-      <!-- Orbiting particle 3 -->
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="140" to="500" dur="9.5s" repeatCount="indefinite"/>
-        <circle cx="58" cy="0" r="3.0" fill="#8b5cf6"/>
+      <!-- Minimal Glowing Code Emblem centered in Core -->
+      <path d="M -13 -8 L -22 0 L -13 8 M 13 -8 L 22 0 L 13 8 M -4.5 11 L 4.5 -11"
+            fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"
+            filter="url(#glowTight-dark)"/>
+
+      <!-- FRONT HALF of Accretion Disk (passes IN FRONT of the 3D sphere!) -->
+      <g transform="rotate(-14)" clip-path="url(#ringFront-dark)">
+        <ellipse rx="146" ry="38" fill="none" stroke="#38bdf8" stroke-width="18" opacity="0.32" filter="url(#glowSoft-dark)"/>
+        <ellipse rx="128" ry="31" fill="none" stroke="url(#plasma-dark)" stroke-width="9" opacity="0.98"/>
+        <ellipse rx="112" ry="25" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="48 48" opacity="1">
+          <animate attributeName="stroke-dashoffset" from="0" to="-390" dur="4.2s" repeatCount="indefinite"/>
+        </ellipse>
+        <ellipse rx="96" ry="20" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="16 28" opacity="0.9">
+          <animate attributeName="stroke-dashoffset" from="0" to="280" dur="6s" repeatCount="indefinite"/>
+        </ellipse>
+      </g>
+
+      <!-- Orbiting glowing 3D satellite photons -->
+      <g transform="rotate(-14)">
+        <circle r="4.5" fill="#ffffff" filter="url(#glowTight-dark)">
+          <animateMotion dur="5.2s" repeatCount="indefinite" path="M -132,0 A 132,33 0 1,1 132,0 A 132,33 0 1,1 -132,0"/>
+          <animate attributeName="r" values="3.2;5.4;3.2" dur="5.2s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3.4" fill="#f472b6" filter="url(#glowTight-dark)">
+          <animateMotion dur="7.6s" begin="1.8s" repeatCount="indefinite" path="M 148,0 A 148,38 0 1,0 -148,0 A 148,38 0 1,0 148,0"/>
+          <animate attributeName="opacity" values="0.95;0.35;0.95" dur="7.6s" repeatCount="indefinite"/>
+        </circle>
       </g>
     </g>
 
-    <!-- Left Content -->
+    <!-- LEFT CONTENT (3D Glassmorphic Typography & Pills) -->
     <!-- Status Badge -->
-    <g transform="translate(46, 36)">
-      <rect width="246" height="28" rx="14" fill="rgba(15, 23, 42, 0.72)" stroke="rgba(139, 92, 246, 0.45)" stroke-width="1"/>
-      <circle cx="16" cy="14" r="4.2" fill="#22c55e">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    <g transform="translate(46, 36)" filter="url(#shadow3d-dark)">
+      <rect width="256" height="30" rx="15" fill="rgba(13, 20, 42, 0.72)" stroke="rgba(139, 92, 246, 0.48)" stroke-width="1"/>
+      <rect width="256" height="30" rx="15" fill="url(#sheen-dark)"/>
+      <circle cx="17" cy="15" r="4.3" fill="#22c55e" filter="url(#glowTight-dark)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.7s" repeatCount="indefinite"/>
       </circle>
-      <text x="29" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="600" fill="#cbd5e1" letter-spacing="0.4">OPEN TO AI/ML &amp; SDE ROLES</text>
+      <text x="31" y="19.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.2" font-weight="700" fill="#dbeafe" letter-spacing="0.6">OPEN TO AI/ML &amp; SDE ROLES</text>
     </g>
 
-    <!-- Name -->
-    <text x="46" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="url(#titleGrad-dark)" letter-spacing="-0.6">G V Vamsidhar Reddy</text>
+    <!-- 3D Extruded Drop-Shadow Name -->
+    <text x="48" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="#000000" opacity="0.42" letter-spacing="-0.8">G V Vamsidhar Reddy</text>
+    <text x="46" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="900" fill="url(#title3d-dark)" letter-spacing="-0.8">G V Vamsidhar Reddy</text>
 
-    <!-- Role Line -->
-    <text x="46" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="600" fill="#cbd5e1">Machine Learning &amp; Backend Developer  ·  <tspan fill="#22d3ee">@vamsireddy2004</tspan></text>
+    <!-- Role -->
+    <text x="46" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#dbeafe">Machine Learning &amp; Backend Developer  ·  <tspan fill="#22d3ee">@vamsireddy2004</tspan></text>
 
-    <!-- Tagline -->
-    <text x="46" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">Building practical AI/ML pipelines, FastAPI services, LLM chatbots &amp; analytics dashboards.</text>
-    <text x="46" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">B.Tech CSE (2022–2026) · CGPA 8.6/10 · Gayatri Vidya Parishad College of Engineering</text>
+    <!-- Summary -->
+    <text x="46" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">Building practical AI/ML pipelines, FastAPI services, LLM chatbots &amp; analytics dashboards.</text>
+    <text x="46" y="203" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">B.Tech CSE (2022–2026) · CGPA 8.6/10 · Gayatri Vidya Parishad College of Engineering</text>
 
-    <!-- Compact Stats Pills -->
-    <g transform="translate(46, 218)">
-      <rect width="144" height="34" rx="10" fill="rgba(15, 23, 42, 0.72)" stroke="#283052" stroke-width="1"/>
-      <text x="14" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#22d3ee">07</text>
-      <text x="36" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">Public Repos</text>
-
-      <g transform="translate(156, 0)">
-        <rect width="166" height="34" rx="10" fill="rgba(15, 23, 42, 0.72)" stroke="#283052" stroke-width="1"/>
-        <text x="14" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#c084fc">2024</text>
-        <text x="52" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">GitHub Member</text>
+    <!-- 3D Glassmorphic Floating Telemetry Pills -->
+    <g transform="translate(46, 229)" filter="url(#shadow3d-dark)">
+      <g>
+        <rect width="146" height="38" rx="11" fill="rgba(13, 20, 42, 0.72)" stroke="rgba(139, 92, 246, 0.48)" stroke-width="1"/>
+        <rect width="146" height="38" rx="11" fill="url(#sheen-dark)"/>
+        <text x="15" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="800" fill="#22d3ee">07</text>
+        <text x="39" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#dbeafe">Public Repos</text>
       </g>
 
-      <g transform="translate(334, 0)">
-        <rect width="176" height="34" rx="10" fill="rgba(15, 23, 42, 0.72)" stroke="#283052" stroke-width="1"/>
-        <text x="14" y="21.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#22c55e">AI/ML</text>
-        <text x="58" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#cbd5e1">Python · FastAPI</text>
+      <g transform="translate(158, 0)">
+        <rect width="166" height="38" rx="11" fill="rgba(13, 20, 42, 0.72)" stroke="rgba(139, 92, 246, 0.48)" stroke-width="1"/>
+        <rect width="166" height="38" rx="11" fill="url(#sheen-dark)"/>
+        <text x="15" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="800" fill="#f472b6">2024</text>
+        <text x="55" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#dbeafe">GitHub Member</text>
+      </g>
+
+      <g transform="translate(336, 0)">
+        <rect width="174" height="38" rx="11" fill="rgba(13, 20, 42, 0.72)" stroke="rgba(139, 92, 246, 0.48)" stroke-width="1"/>
+        <rect width="174" height="38" rx="11" fill="url(#sheen-dark)"/>
+        <text x="15" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="800" fill="#22c55e">AI/ML</text>
+        <text x="61" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#dbeafe">Python · FastAPI</text>
       </g>
     </g>
+
+    <!-- Animated scanning specular light bar along top rim -->
+    <rect x="-260" y="0" width="260" height="2.6" fill="url(#plasma-dark)">
+      <animate attributeName="x" values="-260;980" dur="5s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
-  <!-- Outer border -->
-  <rect x="1" y="1" width="898" height="278" rx="18" fill="none" stroke="#283052" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="298" rx="20" fill="none" stroke="#2d3a68" stroke-width="1.3"/>
 </svg>
